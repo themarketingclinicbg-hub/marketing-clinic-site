@@ -68,14 +68,7 @@ html.p-svc #nacalo .hero-cta-row .btn:hover{background:#7E4A1A!important}
 html.p-svc #nacalo .hero-cta-row .btn::after{content:"\2192";display:inline-block;transition:transform .2s}
 html.p-svc #nacalo .hero-cta-row .btn:hover::after{transform:translateX(3px)}
 html.p-svc #nacalo .hero-cta-row .btn-outline{background:#F5F0E8!important;color:#1E3A2F!important;-webkit-text-fill-color:#1E3A2F!important;box-shadow:none!important}
-html.p-svc .btn:hover,html.p-svc .btn-outline:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}
-/* marquee */
-.nm-marq{overflow:hidden;border-top:1px solid var(--nm-bd);border-bottom:1px solid var(--nm-bd);background:var(--nm-g);padding:16px 0;white-space:nowrap}
-.nm-marq div{display:inline-flex;gap:44px;animation:nmq 38s linear infinite;padding-right:44px}
-.nm-marq span{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:17px;letter-spacing:0;font-synthesis:none;display:inline-flex;align-items:center;gap:44px;color:var(--nm-c)}
-.nm-marq span:after{content:"✚";color:var(--nm-k);font-size:13px}
-@keyframes nmq{to{transform:translateX(-100%)}}
-@media (prefers-reduced-motion:reduce){.nm-marq div{animation:none}}
+html.p-svc .btn:hover,html.p-svc .btn-outline:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.18)}@media (prefers-reduced-motion:reduce){}
 /* hero : tuiles (identiques au modele) */
 html.p-svc .svc-r{display:flex;align-items:stretch}
 html.p-svc .svc-r .st2-grid{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;grid-template-rows:repeat(2,minmax(190px,1fr))!important;gap:16px!important;width:100%;max-width:none!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;margin:0!important;border-radius:0!important}
@@ -677,14 +670,7 @@ html.p-index #nacalo .hero-h1{color:var(--nm-c)!important}
 html.p-index #nacalo .hero-h1 .hg{color:var(--nm-k)!important}
 html.p-index #nacalo .hero-sub{color:var(--nm-mut)!important}
 html.p-index #nacalo .hero-cta-row .btn{background:var(--nm-c)!important;color:var(--nm-g)!important}
-html.p-index #nacalo .hero-cta-row .btn-outline{background:transparent!important;color:var(--nm-c)!important;border:0!important;box-shadow:inset 0 0 0 1px rgba(245,240,232,.35)!important}
-/* marquee */
-.nm-marq{overflow:hidden;border-top:1px solid var(--nm-bd);border-bottom:1px solid var(--nm-bd);background:var(--nm-g);padding:16px 0;white-space:nowrap}
-.nm-marq div{display:inline-flex;gap:44px;animation:nmq 38s linear infinite;padding-right:44px}
-.nm-marq span{font-family:Inter,system-ui,sans-serif;font-weight:500;font-size:17px;letter-spacing:0;font-synthesis:none;display:inline-flex;align-items:center;gap:44px;color:var(--nm-c)}
-.nm-marq span:after{content:"✚";color:var(--nm-k);font-size:13px}
-@keyframes nmq{to{transform:translateX(-100%)}}
-@media (prefers-reduced-motion:reduce){.nm-marq div{animation:none}}
+html.p-index #nacalo .hero-cta-row .btn-outline{background:transparent!important;color:var(--nm-c)!important;border:0!important;box-shadow:inset 0 0 0 1px rgba(245,240,232,.35)!important}@media (prefers-reduced-motion:reduce){}
 /* services */
 html.p-index #uslugi{background:var(--nm-bg)!important}
 html.p-index #uslugi .h2,html.p-index #uslugi h2{color:var(--nm-c)!important}
@@ -888,11 +874,7 @@ html.p-index #audit #ck .qz-mon canvas{filter:drop-shadow(0 0 4px rgba(245,240,2
 .ps-bridge:hover i{transform:translateX(5px)}
 .ps-p{color:rgba(245,240,232,.85)}
 .ps-s{color:#F5F0E8}
-@media(max-width:520px){.ps-bridge{gap:9px;padding:12px 18px;font-size:13.5px}}
-
-.nm-marq span,.nm-marq b{font-weight:500!important;color:#F5F0E8}
-
-/* ===== ROI : 3 tuiles du nouveau modele ===== */
+@media(max-width:520px){.ps-bridge{gap:9px;padding:12px 18px;font-size:13.5px}}/* ===== ROI : 3 tuiles du nouveau modele ===== */
 html.p-index #p1Panel .roi-results{gap:14px!important}
 html.p-index #p1Panel .roi-res{border:0!important;border-radius:28px!important;padding:24px 28px!important;box-shadow:none!important}
 html.p-index #p1Panel .roi-res.roi-res-bad{background:linear-gradient(155deg,#D69A5A 0%,#C98545 55%,#C27F40 100%)!important;color:#11231B!important;box-shadow:0 24px 44px -26px rgba(184,115,51,.7),inset 0 1px 0 rgba(255,255,255,.28)!important}
